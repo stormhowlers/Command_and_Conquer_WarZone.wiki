@@ -5,13 +5,18 @@
 
 # Command&Conquer: WarZone 
 
+![game logo](https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Images/logo%20red%20alert.jpg)
+
+
 WarZone is a new experience following Command Conquer Red Alert2. The game takes place during the main events of the game. And the players will re-experience the conflicts between different groups in the area.
 
 The game will be a [RTS](Real Time Strategy) , Tower Defense game, where 2 players will battle to control the enemy’s base. Each player will need to come with a strategy to manage their resources to defend their base and attack the enemy. With resources they can build or upgrade buildings, and create troupes to attack. Counting on your different and their abilities. 
 
- PHOTO HERE
+
 
 ## The Team: StormHowlers
+
+![StormHowlers Logo](https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Images/stormhowlers%20with%20catchphrase%20-%20Copy.png)
 
 We are an Indi developer team, from members from Barcelona, Spain. We come from the UPC Game Design and Development degree, with different successful personal projects in our back.
 
@@ -19,25 +24,31 @@ The 7 of us decided to work together to create the ultimate C&C [Command and Con
 
 Our Goal is to create a fully functional game with the resources we haves and the skills we learnt in our last projects. We are not aiming to make just a game, we are hunting for a thrilling experience.
 
+![me, he, she, it, them](https://vignette.wikia.nocookie.net/cnc/images/f/f5/Urban_Assault_Squad.jpeg/revision/latest/scale-to-width-down/250?cb=20130613072212)
 OUR PHOTO
 
 We have divided in different rolls we all want to supervise to assure the greatness and successfulness of this military experience.
 Our inside developer structure:
 
-* **Lead**: Andres Ricardo Saladrigas Perez
-  * [Github: name](https://github.com/TheArzhel)
-* **Manager**: Oscar Pons
-  * [Github: name](https://github.com/ponspack9)
-* **Art/Audio**: Joan Barduena
-  * [Github: name](https://github.com/JoanBarduena)
-* **Code**: David Tello
-  * [Github: name](pls)
-* **Design**: Arnau Gallofre
-  * [Github: name](pls)
-* **QA**: Victor Chen
-  * [Github: name](https://github.com/Scarzard)
-* **UI**: Josep Leal
-  * [Github: name](https://github.com/JosepLleal)
+![](https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Images/COMMANDO.png) **Lead**: Andres Ricardo Saladrigas Perez. **Github**: [TheArzhel](https://github.com/TheArzhel)
+
+![](https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Images/SPY.png) 
+**Manager**: Oscar Pons. **Github**: [ponspack9](https://github.com/ponspack9)
+
+![](https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Images/G.I.png) 
+**Art/Audio**: Joan Barduena. **Github**: [JoanBarduena](https://github.com/JoanBarduena)
+
+![](https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Images/ENGNEER.png) 
+**Code**: David Tello. **Github**: [name](pls)
+
+![](https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Images/SABOTAGER.png) 
+**Design**: Arnau Gallofre. **Github**: [name](pls)
+
+![](https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Images/ROCKETEER.png) 
+**QA**: Victor Chen. **Github**: [Scarzard](https://github.com/Scarzard)
+
+![](https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Images/MEDIC.png) 
+**UI**: Josep Leal. **Github**: [JosepLleal](https://github.com/JosepLleal)
 
 ## Index
 

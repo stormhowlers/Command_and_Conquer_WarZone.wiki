@@ -30,3 +30,5 @@ This is how the main menu will look:
 # In Game
 
 # Pause Menu
+
+![alt text](https://raw.githubusercontent.com/Scarzard/StormHowlers/master/Images/pause_menu_flow_diagram.png "Pause Menu flow diagram")

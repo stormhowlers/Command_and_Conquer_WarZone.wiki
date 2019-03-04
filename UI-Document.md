@@ -1,8 +1,8 @@
 # Index
 - [Main Menu](https://github.com/Scarzard/StormHowlers/wiki/UI-Document/#main-menu)
-- [In-Game Menu](https://github.com/Scarzard/StormHowlers/wiki/UI-Document/#ingame-menu)
+- [In Game ](https://github.com/Scarzard/StormHowlers/wiki/UI-Document/#in-game)
 
 # Main Menu
 ![alt text](https://raw.githubusercontent.com/Scarzard/StormHowlers/master/Images/MainMenu.png "Main Menu flow diagram")
 
-# In game
+# In Game

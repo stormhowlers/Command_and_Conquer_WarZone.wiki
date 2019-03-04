@@ -5,4 +5,4 @@
 # Main Menu
 ![alt text](https://raw.githubusercontent.com/Scarzard/StormHowlers/master/Images/MainMenu.png "Main Menu flow diagram")
 
-# InGame Menu
+# In game

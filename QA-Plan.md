@@ -60,7 +60,7 @@ As we can see, there are 4 main categories to cover.
     - Unreproducible: It cannot be reproduced with the steps given.
 
 
-## Template for HacknPlan
+### Template for HacknPlan
 
 HacknPlan offers more options to track down bugs and it's way more visual. This means that by just looking at the QA tab, you can get a very good overview of the listed bugs, the ones that are being worked on an their priority to be fixed.
 

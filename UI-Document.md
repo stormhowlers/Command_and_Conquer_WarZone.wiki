@@ -13,6 +13,10 @@ The main menu has 4 different buttons:
 - **Credits:** Where the players can find information about the team, the license and a link to our website.
 - **Exit Game:** To close the game. 
 
+The layout of the Main Menu will be the same as the original game: All the buttons will be placed in the down right corner of the screen and the logo of the game will be in the middle of the big square.
+
+This is how the main menu will look:
+
 ![alt text](https://raw.githubusercontent.com/Scarzard/StormHowlers/master/Images/mainmenu_layout.png "Main Menu layout")
 
 *Main Menu layout*

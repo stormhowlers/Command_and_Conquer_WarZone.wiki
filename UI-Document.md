@@ -7,15 +7,21 @@ The purpose of this document is to make clear all the structure of the user inte
 - [Pause Menu ](https://github.com/Scarzard/StormHowlers/wiki/UI-Document/#pause-menu)
 
 # Main Menu
-
-![alt text](https://raw.githubusercontent.com/Scarzard/StormHowlers/master/Images/MainMenu.png "Main Menu flow diagram")
-
-*Main Menu flow diagram*
-
+The main menu has 4 different buttons:
+- **Play:** To start a new game. First the players choose side and then the different levels (including the tutorial).
+- **Options:** Where the player can change the game volume (fx and music) and keybinds.
+- **Credits:** Where the players can find information about the team, the license and a link to our website.
+- **Exit Game:** To close the game. 
 
 ![alt text](https://raw.githubusercontent.com/Scarzard/StormHowlers/master/Images/mainmenu_layout.png "Main Menu layout")
 
 *Main Menu layout*
+
+
+
+![alt text](https://raw.githubusercontent.com/Scarzard/StormHowlers/master/Images/MainMenu.png "Main Menu flow diagram")
+
+*Main Menu flow diagram*
 
 # In Game
 

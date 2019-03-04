@@ -5,7 +5,7 @@ In this page, you'll find the tools, methods and tests used during the Quality A
 Index goes here
 
 ## Software used
-We will use the services provided by Github itself, Github issues, as well as HacknPlan. Github issues will be used for both internal and external testing. Hacknplan will be used exclusively by members within the development team.
+We will use the services provided by Github itself, Github issues, as well as HacknPlan. Github issues will be used for both internal and external testing. Hacknplan will be used exclusively by members within the development team.   
 
 The procces to report a bug is called opening a ticket and every QA tester or member within the team can do it. QA manager was the one providing the correct templates that will be used during the whole development process. He will also be the one in charge to make sure every ticket is in order and correct them if there's any issues.
 
@@ -15,7 +15,7 @@ The procces to report a bug is called opening a ticket and every QA tester or me
 
 ### External milestones
 
-After discussing how and when the QA testings will take place with the manager, we decided that major and exhaustive QA testings will take place one week after every delivery, so all the requierements must be fullfilled by then. 
+After discussing how and when the QA testings will take place with the manager, we decided that major and exhaustive QA testings will take place one week after every delivery, so all the requierements must be fullfilled by then.    
 
 This QA tests in particular, will also have an external Quality Test done by people not related with the team by any means.
 
@@ -27,7 +27,9 @@ This QA tests in particular, will also have an external Quality Test done by peo
 | Gold| June 2nd| May 26th|
 
 ### Internal milestones
-After every major feature added, such as creating buildings, troop movement, resource management etc. the team will hold an exhaustive QA testing session lasting 2h where we will make sure that feature we implemented works flawlessly and it has little to no issues whatsoever. This way, we don't drag bugs when implementing other features into our game. This will be done because keeping track of bugs is much easier when done in parts rather than making one before every delivery because unexpected and gamebreaking bugs that cannot be fixed could occur. 
+After every major feature added, such as creating buildings, troop movement, resource management etc. the team will hold an exhaustive QA testing session lasting 2h where we will make sure that feature we implemented works flawlessly and it has little to no issues whatsoever. 
+
+This way, we don't drag bugs when implementing other features into our game. This will be done because keeping track of bugs is much easier when done in parts rather than making one before every delivery because unexpected and gamebreaking bugs that cannot be fixed could occur. 
 
 ## QA workflows
 
@@ -67,14 +69,14 @@ Steps to open a ticket in HacknPlan
 2. Assign it an importance tag.
 3. Fill the description with the provided template. In **Category** and **Reproducibility** mark the corresponding tag with `[]`.
 
-- **Template to be filled in comments.**
-`**- Category: ** Code/Design/Art/UI`
-`**- Reproduction steps: **`
-`1. Step 1`
-`2. Step 2`
-`3. Step 3`
+- Template to be filled the desciption with.
+        **- Category: ** Code/Design/Art/UI
+        **- Reproduction steps: **
+        1. Step 1
+        2. Step 2
+        3. Step 3
 
-`**- Reproducibility: ** Unreproduce/Low/High/Always`
+        **- Reproducibility: ** Unreproduce/Low/High/Always
 
 4. Update the task as you fix it. 
 - Planned: We are aware of the bug and it has all the information needed so any member can work on the bug.

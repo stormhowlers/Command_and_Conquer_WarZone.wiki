@@ -7,7 +7,15 @@ The purpose of this document is to make clear all the structure of the user inte
 - [Pause Menu ](https://github.com/Scarzard/StormHowlers/wiki/UI-Document/#pause-menu)
 
 # Main Menu
+
 ![alt text](https://raw.githubusercontent.com/Scarzard/StormHowlers/master/Images/MainMenu.png "Main Menu flow diagram")
+
+*Main Menu flow diagram*
+
+
+![alt text](https://raw.githubusercontent.com/Scarzard/StormHowlers/master/Images/mainmenu_layout.png "Main Menu layout")
+
+*Main Menu layout*
 
 # In Game
 

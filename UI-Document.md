@@ -1,4 +1,4 @@
-# UI Document Index
+# Index
 - [Main Menu](https://github.com/Scarzard/StormHowlers/wiki/UI-Document/#main-menu)
 - [In-Game Menu](https://github.com/Scarzard/StormHowlers/wiki/UI-Document/#ingame-menu)
 

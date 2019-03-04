@@ -69,11 +69,16 @@ Steps to open a ticket in HacknPlan
 2. Assign it an importance tag.
 3. Fill the description with the provided template. In **Category** and **Reproducibility** mark the corresponding tag with `[]`.
 
-- Template to be filled the desciption with.
+- Template to fill the desciption with.
+
         **- Category: ** Code/Design/Art/UI
+
         **- Reproduction steps: **
+
         1. Step 1
+
         2. Step 2
+
         3. Step 3
 
         **- Reproducibility: ** Unreproduce/Low/High/Always

@@ -15,7 +15,9 @@ The procces to report a bug is called opening a ticket and every QA tester or me
 
 ### External milestones
 
-After discussing how and when the QA testings will take place with the manager, we decided that major and exhaustive QA testings will take place one week after every delivery, so all the requierements must be fullfilled by then. This QA tests in particular, will also have an external Quality Test done by people not related with the team by any means.
+After discussing how and when the QA testings will take place with the manager, we decided that major and exhaustive QA testings will take place one week after every delivery, so all the requierements must be fullfilled by then. 
+
+This QA tests in particular, will also have an external Quality Test done by people not related with the team by any means.
 
 
 |Delivery|Date|QA test|
@@ -33,7 +35,7 @@ After every major feature added, such as creating buildings, troop movement, res
 /foto de lifecycle
 ### Workflow when performing QA tests
 /foto de QA tests
-## Workflow when performing Quality Tests
+### Workflow when performing Quality Tests
 /foto de QT 
 
 ## Ticket parameters
@@ -66,13 +68,13 @@ Steps to open a ticket in HacknPlan
 3. Fill the description with the provided template. In **Category** and **Reproducibility** mark the corresponding tag with `[]`.
 
 - **Template to be filled in comments.**
-`**- Category: ** Code/Design/Art/UI
-**- Reproduction steps: **
-1. Step 1
-2. Step 2
-3. Step 3
+`**- Category: ** Code/Design/Art/UI`
+`**- Reproduction steps: **`
+`1. Step 1`
+`2. Step 2`
+`3. Step 3`
 
-**- Reproducibility: ** Unreproduce/Low/High/Always`
+`**- Reproducibility: ** Unreproduce/Low/High/Always`
 
 4. Update the task as you fix it. 
 - Planned: We are aware of the bug and it has all the information needed so any member can work on the bug.
@@ -87,5 +89,7 @@ A major QA testing session will be taking place one week before each delivery. T
 After each relevant and impactful feature has been added, a QA test will be proposed in order to make sure that the feature is implemented as cleanly as possible. This way, we don't drag bugs that should've been solved long ago.
 
 All members are expected to be present in all the QA testing sessions.
+
+### External QA testing
 
 ## Process for Quality Testing

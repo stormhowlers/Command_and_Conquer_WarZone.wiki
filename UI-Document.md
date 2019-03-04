@@ -1,3 +1,6 @@
+This document explains entirely the user interface of (GAME NAME), with all the changes from the original game (Command & Conquer: Red Alert 2) and all the reasoning behind these changes. 
+The purpose of this document is to make clear all the structure of the user interface, showing flow diagrams of the different menus as well as all the different layouts. 
+
 # Index
 - [Main Menu](https://github.com/Scarzard/StormHowlers/wiki/UI-Document/#main-menu)
 - [In Game ](https://github.com/Scarzard/StormHowlers/wiki/UI-Document/#in-game)

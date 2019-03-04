@@ -81,7 +81,7 @@ Steps to open a ticket in HacknPlan
 
         3. Step 3
 
-        **- Reproducibility: ** Unreproduce/Low/High/Always
+        **- Reproducibility: ** Unreproducible/Low/High/Always
 
 4. Update the task as you fix it. 
 - Planned: We are aware of the bug and it has all the information needed so any member can work on the bug.

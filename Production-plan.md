@@ -45,6 +45,23 @@ On each milestone there will be a release with all the features stated.
 * Website (with video gameplay and trailer)
 * Complete code documentation
 
+# Sprints
+Lorem ipsum
+
+### #1 04-10/03/2019
+### #2 11-17/03/2019
+### #3 18-24/03/2019
+### #4 25-31/03/2019
+### #5 01-07/04/2019
+### #6 08-14/04/2019
+### #7 15-21/04/2019
+### #8 22-28/04/2019
+### #9 29/04/2019 - 05/05/2019
+### #10 06-12/05/2019
+### #11 13-19/05/2019
+### #12 20-26/05/2019
+### #13 27/05/2019 - 02/06/2019
+
 # Risk contingency list
 
 # Gantt chart

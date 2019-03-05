@@ -1,6 +1,6 @@
 
 
-### _Welcome strategist, to the ultime War guide! Your loyal Soldier await your orders that will lead us to victory! Sir, Yes sir._
+### _Welcome strategist, to the ultime War guide! Your loyal Soldier awaits your orders that will lead us to victory! Sir, Yes sir._
 
 <p align="center">
   <img  src="https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Images/goldstar.png" width="100">
@@ -34,55 +34,37 @@ The 7 of us decided to work together to create the ultimate C&C [Command and Con
 
 Our Goal is to create a fully functional game with the resources we haves and the skills we learnt in our last projects. We are not aiming to make just a game, we are hunting for a thrilling experience.
 
-### Roles and persoanl Github links
+### Roles and personal Github links
 
-- **Lead:** Andrés Saladrigas
-   - [Andrés' GitHub Link](https://github.com/TheArzhel)
-   
-- **Management:** Òscar Pons
-   - [Òscar's GitHub Link](https://github.com/ponspack9)
-   
-- **Code:** David Tello
-   - [David's GitHub Link](https://github.com/DavidTello1)
-   
-- **Art/Audio:** Joan Barduena
-   - [Joan's GitHub Link](https://github.com/JoanBarduena)
-   
-- **Design:** Arnau Gallofré
-   - [Arnau's GitHub Link](https://github.com/ggaka6god)
-   
-- **QA:** Víctor Chen
-   - [Victor's GitHub Link](https://github.com/Scarzard)
-   
-- **UI:** Josep Lleal
-   - [Josep's GitHub Link](https://github.com/JosepLleal)
-
-![me, he, she, it, them](https://vignette.wikia.nocookie.net/cnc/images/f/f5/Urban_Assault_Squad.jpeg/revision/latest/scale-to-width-down/250?cb=20130613072212)
-OUR PHOTO
-
-
-We have divided in different rolls we all want to supervise to assure the greatness and successfulness of this military experience.
+We have assigned different roles that each member wants to supervise in order to assure the greatness and successfulness of this military experience.
 Our inside developer structure:
 
-![](https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Images/COMMANDO.png) **Lead**: Andres Ricardo Saladrigas Perez. **Github**: [TheArzhel](https://github.com/TheArzhel)
+- ![](https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Images/COMMANDO.png) **Lead:** Andrés Saladrigas
+   - [Andrés' GitHub Link](https://github.com/TheArzhel)
+   
+- ![](https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Images/SPY.png) **Management:** Òscar Pons
+   - [Òscar's GitHub Link](https://github.com/ponspack9)
+   
+- ![](https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Images/G.I.png) **Code:** David Tello
+   - [David's GitHub Link](https://github.com/DavidTello1)
+   
+- ![](https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Images/ENGNEER.png) **Art/Audio:** Joan Barduena
+   - [Joan's GitHub Link](https://github.com/JoanBarduena)
+   
+- ![](https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Images/SABOTAGER.png) **Design:** Arnau Gallofré
+   - [Arnau's GitHub Link](https://github.com/ggaka6god)
+   
+- ![](https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Images/ROCKETEER.png) **QA:** Víctor Chen
+   - [Victor's GitHub Link](https://github.com/Scarzard)
+   
+- ![](https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Images/MEDIC.png) **UI:** Josep Lleal
+   - [Josep's GitHub Link](https://github.com/JosepLleal)
 
-![](https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Images/SPY.png) 
-**Manager**: Oscar Pons. **Github**: [ponspack9](https://github.com/ponspack9)
+#### Team photo
+OUR PHOTO
 
-![](https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Images/G.I.png) 
-**Art/Audio**: Joan Barduena. **Github**: [JoanBarduena](https://github.com/JoanBarduena)
+![me, he, she, it, them](https://vignette.wikia.nocookie.net/cnc/images/f/f5/Urban_Assault_Squad.jpeg/revision/latest/scale-to-width-down/250?cb=20130613072212)
 
-![](https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Images/ENGNEER.png) 
-**Code**: David Tello. **Github**: [DavidTello1](https://github.com/DavidTello1)
-
-![](https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Images/SABOTAGER.png) 
-**Design**: Arnau Gallofre. **Github**: [ggaka6god](https://github.com/ggaka6god)
-
-![](https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Images/ROCKETEER.png) 
-**QA**: Victor Chen. **Github**: [Scarzard](https://github.com/Scarzard)
-
-![](https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Images/MEDIC.png) 
-**UI**: Josep Leal. **Github**: [JosepLleal](https://github.com/JosepLleal)
 
 
 <p align="center">

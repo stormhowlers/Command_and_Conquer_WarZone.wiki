@@ -1,6 +1,11 @@
 
 
-### _Welcome startegist, to the ultime War guide! Your loyal Soldier await your orders that will lead us to victory! Sir, Yes sir._
+### _Welcome strategist, to the ultime War guide! Your loyal Soldier await your orders that will lead us to victory! Sir, Yes sir._
+
+<p align="center">
+  <img  src="https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Images/goldstar.png" width="100">
+</p>
+
 
 
 # Command&Conquer: WarZone 
@@ -13,6 +18,11 @@ WarZone is a new experience following Command Conquer Red Alert2. The game takes
 The game will be a [RTS](Real Time Strategy) , Tower Defense game, where 2 players will battle to control the enemy’s base. Each player will need to come with a strategy to manage their resources to defend their base and attack the enemy. With resources they can build or upgrade buildings, and create troupes to attack. Counting on your different and their abilities. 
 
 
+<p align="center">
+  <img  src="https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Images/goldstar.png" width="50">
+  <img  src="https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Images/goldstar.png" width="100">
+  <img  src="https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Images/goldstar.png" width="50">
+</p>
 
 ## The Team: StormHowlers
 
@@ -26,6 +36,7 @@ Our Goal is to create a fully functional game with the resources we haves and th
 
 ![me, he, she, it, them](https://vignette.wikia.nocookie.net/cnc/images/f/f5/Urban_Assault_Squad.jpeg/revision/latest/scale-to-width-down/250?cb=20130613072212)
 OUR PHOTO
+
 
 We have divided in different rolls we all want to supervise to assure the greatness and successfulness of this military experience.
 Our inside developer structure:
@@ -50,6 +61,12 @@ Our inside developer structure:
 ![](https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Images/MEDIC.png) 
 **UI**: Josep Leal. **Github**: [JosepLleal](https://github.com/JosepLleal)
 
+
+<p align="center">
+  <img  src="https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Images/goldstar.png" width="50">
+</p>
+
+
 ## Index
 
 * [Command & Conquer: red alert 2]()
@@ -62,6 +79,10 @@ Our inside developer structure:
 * [Production Plan]()
 * [Contact](https://github.com/Scarzard/StormHowlers/wiki/Contac-us)
 
+
+<p align="center">
+  <img  src="https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Images/goldstar.png" width="50">
+</p>
 
 ## License
 
@@ -78,9 +99,13 @@ Our inside developer structure:
 > THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 
+<p align="center">
+  <img  src="https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Images/goldstar.png" width="50">
+</p>
 
 ### Disclaimer
 ###### The team is not the author or owner of any of the assests of the original game Command and Conquer: red Alert2. This is ment to be a Estudent proyect. we do not plan to comercialiaze or gain any tipe of economical benefit put of it
 ###### Any content from the original game is owned by Electronic Arts and created by the respective artists and developers.
 
-NEXT>
+
+[Next >](https://github.com/Scarzard/StormHowlers/wiki/Original-Game)

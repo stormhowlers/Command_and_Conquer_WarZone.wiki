@@ -1,14 +1,14 @@
 ## Index
 
 - [Introduction](https://github.com/Scarzard/StormHowlers/wiki/Tech-Design-Document/#introduction)
-* Target Hardware
-* External Tools
-* Performance Budget
-* Branching Policy
-* Code Style
-* UML
-* Version List
-* Build Delivery Method
+- [Target Hardware](https://github.com/Scarzard/StormHowlers/wiki/Tech-Design-Document#target-hardware)
+- [External Tools](https://github.com/Scarzard/StormHowlers/wiki/Tech-Design-Document/#external-tools)
+- [Performance Budget](https://github.com/Scarzard/StormHowlers/wiki/Tech-Design-Document/#performance-budget)
+- [Branching Policy](https://github.com/Scarzard/StormHowlers/wiki/Tech-Design-Document/#branching-policy)
+- [Code Style](https://github.com/Scarzard/StormHowlers/wiki/Tech-Design-Document/#code-style)
+- [UML](https://github.com/Scarzard/StormHowlers/wiki/Tech-Design-Document/#uml)
+- [Version List](https://github.com/Scarzard/StormHowlers/wiki/Tech-Design-Document/#version-list)
+- [Build Delivery Method](https://github.com/Scarzard/StormHowlers/wiki/Tech-Design-Document/#build-delivery-method)
 
 
 ## Introduction

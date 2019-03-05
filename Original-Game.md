@@ -70,6 +70,38 @@ Allies found out of one of the most important facilities and Yuri move his troop
   <img  src="https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Images/goldstar.png" width="35">
 </p>
 
+### Gameplay
+
+The main strategy revolves around resources. The player will have to manage gold, as the only one. There are different ways to acquire it from the map or even stealing it from the enemy
+As any other C&C Red Alert from the family, the game main mechanics are selecting a managing troops to explore an unknown land. By moving, the map unveils showing new places and enemies.
+Each unit from the army has different stats, weakness and strengths. Selecting the units, the player can click anywhere on the map and the units will follow his orders, and upon hitting a target and clicking it the units will attack it.
+The player manages his resources to build and upgrade building that will increase or give new abilities to the player. 
+The usual steps followed in this genre, comes as, making troops and buildings, searching resources and finding weak enemies, followed by upgrading armies and building that will allow the player to move faster and be more powerful, leading to more difficult confrontations.
+The winning conditions achieved after the player takes control of the control points of the others faction main base or destroy them.
+The player must select between the two main factions. Balancing between both of them, having different abilities, units and buildings. Soviets starts with a much powerful army at the beginning, and have more a quick appeal to getting advance features. The allies have a slower pace, starting with less powerful army, but with and better overall fire power than the soviets.
+ 
+During the **single player** experience, the player is given some different objective he needs to follow to advance in the history, varying from killing enemies units, bases or capturing specific targets.
+
+The **multiplayer** experiences allows players form a LAN or internet connections to play tournaments against each other’s, following the same core mechanics as single player mode.
+
+### Gallery
+
+Some footage that may be important for clarifying the key concepts mentioned above. Regarding unit movement, map movement, unit attacks. Map resources, exploring new areas, different units with their respective skills.
+
+<p align="center">
+  <img  src="https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Images/gif%20red%20alert%20gameplay%202.gif" width="400">
+  <img  src="https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Images/gif%20red%20alert%20gameplay%203.gif" width="400">
+  <img  src="https://github.com/Scarzard/StormHowlers/blob/Wiki/Images/gif%20red%20alert%20gameplay.gif" width="400">
+  <img  src="https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Images/Red-Alert-2-gameplay%203.jpg" width="400">
+  <img  src="https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Images/Red%20Alert%202%20gameplay%204.png" width="400">
+  <img  src="https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Images/Red%20Alert%202%20gameplay.png" width="400">
+  <img  src="https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Images/Red%20Alert%202%20gameplay%202.png" width="400">
+</p>
+
+
+<p align="center">
+  <img  src="https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Images/goldstar.png" width="35">
+</p>
 
 #### **Creators and Owners:**
 ![westwood studios logo](https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Images/westwood-studios-logo.png) <img  src="https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Images/Electronic-arts-logo.jpg" width="350">

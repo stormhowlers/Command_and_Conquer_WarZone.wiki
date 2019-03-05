@@ -23,14 +23,19 @@ These are core mechanics and ideas that the game must follow during the whole de
 ### Objectives
 The main objective is to destroy the main building from the opposing force.
 
-> 1. Short-term objectives: resource management, building creation and distribution, skirmishes between armies.
-> 2. Mid-term objectives: upgrade buildings/troops, arms race and war zone control.
-> 3. Long-term objectives: overwhelm the enemy's base
+> **1. Short-term objectives:** resource management, building creation and distribution, skirmishes between armies.
+> **2. Mid-term objectives:** upgrade buildings/troops, arms race and war zone control.
+> **3. Long-term objectives:** overwhelm the enemy's base
 
 ### Win/Lose conditions
 In our game, the only way to achieve absolute victory and establish your dominance over the enemy is to destroy their main building. Contrarily, if your main building gets destroyed, the only thing awaiting you is a shameful defeat.
 
 ## Gameplay systems
+### Gold production and gathering
+
+### Unit creation, upgrades and objectives
+
+### Building creation, upgardes and main functionalities
 
 ## Elements and features
 ### Buildings
@@ -48,3 +53,8 @@ In our game, the only way to achieve absolute victory and establish your dominan
 | Soldier | pic | 50 | 10 | 7 | 1 | 50 |
 | Rifleman| pic | 80 | 20 | 10 | 15 | 35 |
 | Tank | pic | 200 | 500 | 50 | 15 | 10 |
+
+## Controls
+You will need two controllers in order to play.
+
+(explanation goes here)

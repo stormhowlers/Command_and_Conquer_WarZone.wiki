@@ -1,6 +1,16 @@
 # General Calendar 
 including every sprint and milestone for each version
 
+## Working plan
+* **Weekly Stand-ups**, setted on Monday 15:00, when all the work from the previous week will be evaluated and new objectives for the current week will be assigned, and on Friday 13:00, when there will be a tracking of the progression and reorganization of work if needed.
+
+* Team communication:
+  * **Hack n plan**, all the objectives divided into tasks to have a constant view of the progression and work flow, avoiding work overlapping.
+  * **TeamUp**, team calendar to state any kind of issue related to available hours.
+  * **Team realtime chat**, any member can freely comunicate anytime through it.
+
+* **Prevention build** created one week before each release, proper testing and bug free releases are a must.
+
 ## Milestones
 On each milestone there will be a release with all the features stated.
 

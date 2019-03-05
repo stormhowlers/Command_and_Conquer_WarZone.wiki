@@ -50,10 +50,10 @@ Our inside developer structure:
 **Art/Audio**: Joan Barduena. **Github**: [JoanBarduena](https://github.com/JoanBarduena)
 
 ![](https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Images/ENGNEER.png) 
-**Code**: David Tello. **Github**: [name](pls)
+**Code**: David Tello. **Github**: [DavidTello1](https://github.com/DavidTello1)
 
 ![](https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Images/SABOTAGER.png) 
-**Design**: Arnau Gallofre. **Github**: [name](pls)
+**Design**: Arnau Gallofre. **Github**: [ggaka6god](https://github.com/ggaka6god)
 
 ![](https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Images/ROCKETEER.png) 
 **QA**: Victor Chen. **Github**: [Scarzard](https://github.com/Scarzard)

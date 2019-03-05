@@ -24,7 +24,9 @@ These are core mechanics and ideas that the game must follow during the whole de
 The main objective is to destroy the main building from the opposing force.
 
 > **1. Short-term objectives:** resource management, building creation and distribution, skirmishes between armies.
+
 > **2. Mid-term objectives:** upgrade buildings/troops, arms race and war zone control.
+
 > **3. Long-term objectives:** overwhelm the enemy's base
 
 ### Win/Lose conditions

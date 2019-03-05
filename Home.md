@@ -28,11 +28,34 @@ The game will be a [RTS](Real Time Strategy) , Tower Defense game, where 2 playe
 
 ![StormHowlers Logo](https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Images/stormhowlers%20with%20catchphrase%20-%20Copy.png)
 
-We are an Indi developer team, from members from Barcelona, Spain. We come from the UPC Game Design and Development degree, with different successful personal projects in our back.
+We are an Indie developer team, formed by members from Barcelona, Spain. We come from the UPC Game Design and Development degree, with different successful personal projects on our back.
 
 The 7 of us decided to work together to create the ultimate C&C [Command and Conquer] retro multiplayer experience that the saga deserves.
 
 Our Goal is to create a fully functional game with the resources we haves and the skills we learnt in our last projects. We are not aiming to make just a game, we are hunting for a thrilling experience.
+
+### Roles and persoanl Github links
+
+- **Lead:** Andrés Saladrigas
+   - [Andrés' GitHub Link](https://github.com/TheArzhel)
+   
+- **Management:** Òscar Pons
+   - [Òscar's GitHub Link](https://github.com/ponspack9)
+   
+- **Code:** David Tello
+   - [David's GitHub Link](https://github.com/DavidTello1)
+   
+- **Art/Audio:** Joan Barduena
+   - [Joan's GitHub Link](https://github.com/JoanBarduena)
+   
+- **Design:** Arnau Gallofré
+   - [Arnau's GitHub Link](https://github.com/ggaka6god)
+   
+- **QA:** Víctor Chen
+   - [Victor's GitHub Link](https://github.com/Scarzard)
+   
+- **UI:** Josep Lleal
+   - [Josep's GitHub Link](https://github.com/JosepLleal)
 
 ![me, he, she, it, them](https://vignette.wikia.nocookie.net/cnc/images/f/f5/Urban_Assault_Squad.jpeg/revision/latest/scale-to-width-down/250?cb=20130613072212)
 OUR PHOTO

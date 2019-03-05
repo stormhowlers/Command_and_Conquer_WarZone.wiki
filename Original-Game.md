@@ -28,6 +28,55 @@ As red Alert2 does, we can find elements such as Gold, different troop, and buil
 
 ## Command & Conquer Games 
 
+### **Red alert series**
+
+<p align="center">
+  <img  src="https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Images/gif%20red%20alert.gif" width="250">
+</p>
+
+
+The Red alert games are a subseries of the Command and Conquer. 
+The games takes place in a parallel universe where Albert Einstein creates a time machine to go back in time, preventing Hitler to start the World War II. After killing him, the Soviet Union becomes more powerful and unleashed their fire power to Europe, starting the main plot of the red alert games.
+
+The games keep on, switching between the soviets and the allies featuring the fight between them.
+
+<p align="center">
+  <img  src="https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Images/goldstar.png" width="35">
+</p>
+
+**Games in the series**
+
+<img  src="https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Images/cc%20red%20alert1%20cover.jpg" width="110">
+
+* Command & Conquer: Red Alert (1996)  
+  * Command & Conquer: Red Alert: Counterstrike (expansion pack) (1997)
+  * Command & Conquer: Red Alert: The Aftermath (expansion pack) (1997)
+  * Command & Conquer: Red Alert: Retaliation (1998) - This was a compilation of Counterstrike and The Aftermath released for the PlayStation
+
+<img  src="https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Images/ccredalert2cover.jpg" width="100">
+
+* Command & Conquer: Red Alert 2 (2000)  
+  * Command & Conquer: Yuri's Revenge (expansion pack) (2001)
+
+<img  src="https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Images/command%20and%20conquer%20red%20alert%203%20cover.jpg" width="100">
+
+* Command & Conquer: Red Alert 3 (2008)  
+  * Command & Conquer: Red Alert 3 – Uprising (standalone expansion pack) (2009)
+  * Command & Conquer: Red Alert 3 – Commander's Challenge (standalone game for the PlayStation 3 and Xbox 360) (2009)
+
+<img  src="https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Images/ccredalert2cover%20ios.jpg" width="100">
+
+
+* Command & Conquer: Red Alert (iOS) (2009)
+
+Note: Games in the series Part taken straight from [Wikipedia](https://en.wikipedia.org/wiki/Command_%26_Conquer:_Red_Alert_(series))
+
+<p align="center">
+  <img  src="https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Images/goldstar.png" width="35">
+<img  src="https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Images/goldstar.png" width="50">
+<img  src="https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Images/goldstar.png" width="35">
+</p>
+
 ### Red Alert 2
 
 ![red alert2 cover](https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Images/ccredalert2cover.jpg)

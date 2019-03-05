@@ -41,6 +41,30 @@ The game continues the story of Red Alert game. Two factions, the Soviets and th
 
 #### Plot
 
+The game tells two different stories depending on the faction you decide to play. The player must select between Soviets and Allies. 
+The story takes place in 1987 were the World War3 takes place after The soviet union decide to launch an attack on the U.S and destroying the pentagon.You play either as a commander of the soviets, leading the team to victory or as a general from the allies that must stop the soviet forces.
+
+
+### **Allies:**
+
+As a general for the allies you find out a mind controlling devices that the soviets are using to control the president, and your mission is to destroy this equipment and free the president of their control. After finding out and destroying the equipment, the Intel finds out another device that is controlling the whole country, and during the mission the machine was destroyed but with a high price, the soviets detonate a nuclear missile in the city. After this events you must regain control of the capital and eliminate the soviets. The successful mission lead to the team to their next mission, trying to protect A new allied machine capable of transporting troops to anywhere in the world. 
+In the end, the troops find their way to Moscow and eliminate the commander regaining peace.
+
+
+<p align="center">
+  <img  src="https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Images/allies_logo.png" width="200">
+</p>
+
+
+
+### **Soviets:**
+
+After invading the pentagon, and launching several attacks to the U.S, the commander of the soviet forces, Yuri, takes control of the mind of the president with a new machinery that allows them to control the mind of different targets. While the allies try to find the machine, and they receive backup from Europe forces, Yuri’s take advantage of the situation and conquer Paris, destroying it and using it as a military new complex.
+Allies found out of one of the most important facilities and Yuri move his troops to defend it. After successfully defeating the enemy, the soviets faces some inside job problems, leading to the Allies forces to classified info. The commander decides to go one step forward and attack the allies to destroy their new equipment before they can use it. Yuri got almost kill and the player successfully becomes the ruler of the whole world after defeating the enemy.
+
+<p align="center">
+  <img  src="https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Images/soviets%20logo.png" width="150">
+</p>
 
 <p align="center">
   <img  src="https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Images/goldstar.png" width="35">
@@ -133,6 +157,14 @@ As shown, the game was a critical success with good ratings all around the marke
 
 #### Expansion
 
+**Expansion pack plot: Yuri`s Revenge**
+
+![Yuris Revenge](https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Images/ccyurisexpansion.jpg)
+
+The Expansion features the story, where the allies were victorious. Yuri have been working in some secret plan of mind control. Taking a net of Psychic masterminds that will help him control the world. 
+The main game follows deciding one faction where you must fight as the soviets or allies.
+AS allies story follows, Yuri is imprisoned after much conflict and isolated of the world
+The other way around, soviets, you combine with the allies to fight against Yuri after his masterplan goes on. Yuri uses a time machine to travel back on time, but thanks to your efforts, the machine was sabotage and Yuri ends up with the dinosaurs. Yuri gets kill by a T-Rex 
 
 <p align="center">
   <img  src="https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Images/goldstar.png" width="35">

@@ -69,7 +69,7 @@ The games keep on, switching between the soviets and the allies featuring the fi
 
 * Command & Conquer: Red Alert (iOS) (2009)
 
-Note: Games in the series Part taken straight from [Wikipedia](https://en.wikipedia.org/wiki/Command_%26_Conquer:_Red_Alert_(series))
+**Note**: Games in the series Part taken straight from [Wikipedia](https://en.wikipedia.org/wiki/Command_%26_Conquer:_Red_Alert_(series))
 
 <p align="center">
   <img  src="https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Images/goldstar.png" width="35">
@@ -288,3 +288,5 @@ Once again receiving positive reviews and best expasion pack of 2001 by _PC Game
 <p align="center">
   <img  src="https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Images/goldstar.png" width="35">
 </p>
+
+[< Back ](https://github.com/Scarzard/StormHowlers/wiki) | [Next >]()

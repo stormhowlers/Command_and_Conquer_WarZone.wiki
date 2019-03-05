@@ -60,7 +60,7 @@ Our inside developer structure:
 * [Tech Design Document]()
 * [QA Plan]()
 * [Production Plan]()
-* [Social Media]()
+* [Contact](https://github.com/Scarzard/StormHowlers/wiki/Contac-us)
 
 
 ## License

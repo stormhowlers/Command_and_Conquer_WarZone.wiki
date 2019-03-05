@@ -11,10 +11,10 @@ The players will have to manage resources in order to create buildings and troop
 ## Game Pillars
 
 These are core mechanics and ideas that the game must follow during the whole development process. We will not tolerate any deviation from said pillars:
-- Resource management: the player must manage and distribute his resources in a smart way to vercome the opponent.
-- Constant feeling of danger and tension: both players will be able to see the enemy's base at any given time and the exact moment they deploy troops.
-- Tower defense: the game will 
-- Basic troop management/movement: the game will feature a simplified troop system and their movements and objectives will be automatized.
+- **Resource management:** the player must manage and distribute his resources in a smart way to vercome the opponent.
+- **Constant feeling of danger and tension:** both players will be able to see the enemy's base at any given time and the exact moment they deploy troops.
+- **Tower defense:** the main win/lose condition will be determined by who manages to destroy the enemy's Town Hall first.
+- **Basic troop management/movement:** the game will feature a simplified troop system and their movements and objectives will be automatized.
 
 ## Game flow
 

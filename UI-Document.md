@@ -17,13 +17,13 @@ The layout of the Main Menu will be the same as the original game: All the butto
 
 This is how the main menu will look:
 
-![alt text](https://raw.githubusercontent.com/Scarzard/StormHowlers/master/Images/mainmenu_layout.png "Main Menu layout")
+![alt text](https://raw.githubusercontent.com/Scarzard/StormHowlers/master/docs/Wiki%20Images/UI/mainmenu_layout.png "Main Menu layout")
 
 *Main Menu layout*
 
 
 
-![alt text](https://raw.githubusercontent.com/Scarzard/StormHowlers/master/Images/MainMenu.png "Main Menu flow diagram")
+![alt text](https://raw.githubusercontent.com/Scarzard/StormHowlers/master/docs/Wiki%20Images/UI/MainMenu.png "Main Menu flow diagram")
 
 *Main Menu flow diagram*
 
@@ -31,4 +31,4 @@ This is how the main menu will look:
 
 # Pause Menu
 
-![alt text](https://raw.githubusercontent.com/Scarzard/StormHowlers/master/Images/pause_menu_flow_diagram.png "Pause Menu flow diagram")
+![alt text](https://raw.githubusercontent.com/Scarzard/StormHowlers/master/docs/Wiki%20Images/UI/pause_menu_flow_diagram.png "Pause Menu flow diagram")

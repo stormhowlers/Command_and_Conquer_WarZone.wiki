@@ -153,6 +153,8 @@ As shown, the game was a critical success with good ratings all around the marke
 
 <p align="center">
   <img  src="https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Images/goldstar.png" width="35">
+<img  src="https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Images/goldstar.png" width="35">
+<img  src="https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Images/goldstar.png" width="35">
 </p>
 
 #### Expansion
@@ -165,6 +167,42 @@ The Expansion features the story, where the allies were victorious. Yuri have be
 The main game follows deciding one faction where you must fight as the soviets or allies.
 AS allies story follows, Yuri is imprisoned after much conflict and isolated of the world
 The other way around, soviets, you combine with the allies to fight against Yuri after his masterplan goes on. Yuri uses a time machine to travel back on time, but thanks to your efforts, the machine was sabotage and Yuri ends up with the dinosaurs. Yuri gets kill by a T-Rex 
+
+<p align="center">
+  <img  src="https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Images/goldstar.png" width="35">
+</p>
+
+#### **Creators and Owners:**
+
+The expansion was created by **Westwood estudios** and published by **Electronic Arts**. 
+Some notable mentions goes to:
+* **Designer(s)**:	Todd Owens, Dustin Browder
+* **Programmer(s)**: 	Michael S. Booth
+* **Artist(s)**: 	Phil Robb, Josh Taylor
+* **Composer(s)**: Frank Klepacki
+
+<p align="center">
+  <img  src="https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Images/goldstar.png" width="35">
+</p>
+
+#### **Release Dates**: 
+The game was realeased on North America in October 10, 2001 and in the European Union some days after in Octuber 29 of the same year.
+
+<p align="center">
+  <img  src="https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Images/goldstar.png" width="35">
+</p>
+
+#### **Market:**
+The expansion receivind 85% from _GameRankings_ . Also 86/100 from _Metacritic_ staff.
+Once again receiving positive reviews and best expasion pack of 2001 by _PC GamePro US_.
+
+| Reception  |  |
+--- | --- |
+| Aggregator| Score|
+| GameRankings      | 85% |
+| Metacritic    |  86/100 |
+
+**Note**: Table information provided by [Wikipedia](https://en.wikipedia.org/wiki/Command_%26_Conquer:_Yuri%27s_Revenge#Reception)
 
 <p align="center">
   <img  src="https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Images/goldstar.png" width="35">

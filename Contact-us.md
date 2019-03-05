@@ -1,6 +1,6 @@
 # Contac Us
 
-As the project continues, you can find us at Twitter, where we will be sharing thoughts and content of the development. Weekly advances will be posted. We are open for contributor, testers or ideas. Please do not hesitate to contac us.
+As the project continues, you can find us at Twitter, where we will be sharing thoughts and content of the development. Weekly advances will be posted. We are open for contributors, testers or ideas. Please do not hesitate to contact us.
 
 Anything else, if you want to contact any of the members feel free to contact us from our personal twitter account that you can find in the Team Twitter Description. 
 

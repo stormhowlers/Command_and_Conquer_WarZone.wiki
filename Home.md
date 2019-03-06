@@ -1,16 +1,14 @@
-
-
-### _Welcome strategist, to the ultime War guide! Your loyal Soldier awaits your orders that will lead us to victory! Sir, Yes sir._
+### _Welcome strategist, to the ultime War guide! Your loyal Soldier awaits your orders that will lead us to victory! Sir, yes sir!._
 
 <p align="center">
-  <img  src="https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Images/goldstar.png" width="100">
+  <img  src="https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Wiki%20Images/Home%20Page/goldstar.png" width="100">
 </p>
-
-
 
 # Command&Conquer: WarZone 
 
-![game logo](https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Images/logo%20red%20alert.jpg)
+![game logo](https://cncnet.org/images/games/red-alert-2/logo.png)
+
+We need to change this logo so it has our game name
 
 
 WarZone is a new experience following Command Conquer Red Alert2. The game takes place during the main events of the game. And the players will re-experience the conflicts between different groups in the area.
@@ -19,14 +17,14 @@ The game will be a [RTS](Real Time Strategy) , Tower Defense game, where 2 playe
 
 
 <p align="center">
-  <img  src="https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Images/goldstar.png" width="50">
-  <img  src="https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Images/goldstar.png" width="100">
-  <img  src="https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Images/goldstar.png" width="50">
+  <img  src="https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Wiki%20Images/Home%20Page/goldstar.png" width="50">
+  <img  src="https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Wiki%20Images/Home%20Page/goldstar.png" width="100">
+  <img  src="https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Wiki%20Images/Home%20Page/goldstar.png" width="50">
 </p>
 
 ## The Team: StormHowlers
 
-![StormHowlers Logo](https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Images/stormhowlers%20with%20catchphrase%20-%20Copy.png)
+![StormHowlers Logo](https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Wiki%20Images/Home%20Page/stormhowlers%20with%20catchphrase.png)
 
 We are an Indie developer team, formed by members from Barcelona, Spain. We come from the UPC Game Design and Development degree, with different successful personal projects on our back.
 
@@ -39,25 +37,25 @@ Our Goal is to create a fully functional game with the resources we haves and th
 We have assigned different roles that each member wants to supervise in order to assure the greatness and successfulness of this military experience.
 Our inside developer structure:
 
-- ![](https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Images/COMMANDO.png) **Lead:** Andrés Saladrigas
+- ![](https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Wiki%20Images/Home%20Page/COMMANDO.png) **Lead:** Andrés Saladrigas
    - [Andrés' GitHub Link](https://github.com/TheArzhel)
    
-- ![](https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Images/SPY.png) **Management:** Òscar Pons
+- ![](https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Wiki%20Images/Home%20Page/SPY.png) **Management:** Òscar Pons
    - [Òscar's GitHub Link](https://github.com/ponspack9)
    
-- ![](https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Images/G.I.png) **Code:** David Tello
+- ![](https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Wiki%20Images/Home%20Page/G.I.png) **Code:** David Tello
    - [David's GitHub Link](https://github.com/DavidTello1)
    
-- ![](https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Images/ENGNEER.png) **Art/Audio:** Joan Barduena
+- ![](https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Wiki%20Images/Home%20Page/ENGNEER.png) **Art/Audio:** Joan Barduena
    - [Joan's GitHub Link](https://github.com/JoanBarduena)
    
-- ![](https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Images/SABOTAGER.png) **Design:** Arnau Gallofré
+- ![](https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Wiki%20Images/Home%20Page/SABOTAGER.png) **Design:** Arnau Gallofré
    - [Arnau's GitHub Link](https://github.com/ggaka6god)
    
-- ![](https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Images/ROCKETEER.png) **QA:** Víctor Chen
+- ![](https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Wiki%20Images/Home%20Page/ROCKETEER.png) **QA:** Víctor Chen
    - [Victor's GitHub Link](https://github.com/Scarzard)
    
-- ![](https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Images/MEDIC.png) **UI:** Josep Lleal
+- ![](https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Wiki%20Images/Home%20Page/MEDIC.png) **UI:** Josep Lleal
    - [Josep's GitHub Link](https://github.com/JosepLleal)
 
 #### Team photo
@@ -68,18 +66,18 @@ OUR PHOTO
 
 
 <p align="center">
-  <img  src="https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Images/goldstar.png" width="50">
+  <img  src="https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Wiki%20Images/Home%20Page/goldstar.png" width="50">
 </p>
 
 
 ## Index
 
-* [Command & Conquer: red alert 2](https://github.com/Scarzard/StormHowlers/wiki/1.-Original-Game:-Command-&-Conquer-Red-Alert-2)
-* [Game Design document](https://github.com/Scarzard/StormHowlers/wiki/2.-GDD-(Game-Design-Document)) 
-* [User Interface document](https://github.com/Scarzard/StormHowlers/wiki/3.-UI-Document)
+* [Command & Conquer: Red Alert 2](https://github.com/Scarzard/StormHowlers/wiki/1.-Original-Game:-Command-&-Conquer-Red-Alert-2)
+* [Game Design Document](https://github.com/Scarzard/StormHowlers/wiki/2.-GDD-(Game-Design-Document)) 
+* [User Interface Document](https://github.com/Scarzard/StormHowlers/wiki/3.-UI-Document)
 * [Audio Bible](https://github.com/Scarzard/StormHowlers/wiki/4.-Audio-Bible)
 * [Art Bible](https://github.com/Scarzard/StormHowlers/wiki/5.-Art-Bible)
-* [Tech Design Document](https://github.com/Scarzard/StormHowlers/wiki/6.-TDD-(Tech-Design-Document))
+* [Technical Design Document](https://github.com/Scarzard/StormHowlers/wiki/6.-TDD-(Tech-Design-Document))
 * [QA Plan](https://github.com/Scarzard/StormHowlers/wiki/7.-QA-Plan)
 * [Production Plan](https://github.com/Scarzard/StormHowlers/wiki/8.-Production-plan)
 * [Contact](https://github.com/Scarzard/StormHowlers/wiki/Contact-us)
@@ -87,7 +85,7 @@ OUR PHOTO
 
 
 <p align="center">
-  <img  src="https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Images/goldstar.png" width="50">
+  <img  src="https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Wiki%20Images/Home%20Page/goldstar.png" width="50">
 </p>
 
 ## License

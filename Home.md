@@ -75,14 +75,14 @@ OUR PHOTO
 ## Index
 
 * [Command & Conquer: red alert 2](https://github.com/Scarzard/StormHowlers/wiki/1.-Original-Game:-Command-&-Conquer-Red-Alert-2)
-* [Game Design document](https://github.com/Scarzard/StormHowlers/wiki/GDD-(Game-Design-Document)) OJO
+* [Game Design document](https://github.com/Scarzard/StormHowlers/wiki/2.-GDD-(Game-Design-Document)) 
 * [User Interface document](https://github.com/Scarzard/StormHowlers/wiki/3.-UI-Document)
 * [Audio Bible](https://github.com/Scarzard/StormHowlers/wiki/4.-Audio-Bible)
 * [Art Bible](https://github.com/Scarzard/StormHowlers/wiki/5.-Art-Bible)
 * [Tech Design Document](https://github.com/Scarzard/StormHowlers/wiki/6.-TDD-(Tech-Design-Document))
 * [QA Plan](https://github.com/Scarzard/StormHowlers/wiki/7.-QA-Plan)
 * [Production Plan](https://github.com/Scarzard/StormHowlers/wiki/8.-Production-plan)
-* [Contact](https://github.com/Scarzard/StormHowlers/wiki/Contac-us)
+* [Contact](https://github.com/Scarzard/StormHowlers/wiki/Contact-us)
 * [Bibliography](https://github.com/Scarzard/StormHowlers/wiki/Bibliographic-information)
 
 
@@ -114,4 +114,4 @@ OUR PHOTO
 ###### Any content from the original game is owned by Electronic Arts and created by the respective artists and developers.
 
 
-[Next >](https://github.com/Scarzard/StormHowlers/wiki/Original-Game)
+[Next >](https://github.com/Scarzard/StormHowlers/wiki/1.-Original-Game:-Command-&-Conquer-Red-Alert-2)

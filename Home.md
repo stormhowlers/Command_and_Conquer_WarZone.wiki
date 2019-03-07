@@ -91,8 +91,6 @@ _**From top to bottom and from left to right:** Andrés Saladrigas, Victor Chen,
 
 ## License
 
-
-
 > MIT License
 > 
 > Copyright (c) 2019 StormHowlers
@@ -109,7 +107,7 @@ _**From top to bottom and from left to right:** Andrés Saladrigas, Victor Chen,
 </p>
 
 ### Disclaimer
-###### The team is not the author or owner of any of the assests of the original game Command and Conquer: red Alert2. This is ment to be a Estudent proyect. we do not plan to comercialiaze or gain any tipe of economical benefit put of it
+###### The team is not the author or owner of any of the assests of the original game Command and Conquer: Red Alert2. This is ment to be a student project. We do not plan to comercialize or gain any tipe of economical benefit from it.
 ###### Any content from the original game is owned by Electronic Arts and created by the respective artists and developers.
 
 

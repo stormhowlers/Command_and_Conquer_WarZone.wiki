@@ -59,9 +59,10 @@ Our inside developer structure:
    - [Josep's GitHub Link](https://github.com/JosepLleal)
 
 #### Team photo
-OUR PHOTO
 
-![me, he, she, it, them](https://vignette.wikia.nocookie.net/cnc/images/f/f5/Urban_Assault_Squad.jpeg/revision/latest/scale-to-width-down/250?cb=20130613072212)
+![](https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Wiki%20Images/Home%20Page/team_photo.jpeg)
+
+_**From top to bottom and from left to right:** Andrés Saladrigas, Victor Chen, Arnau Gallofré, Josep Lleal, Joan Barduena, Óscar Pons and David Tello_
 
 
 

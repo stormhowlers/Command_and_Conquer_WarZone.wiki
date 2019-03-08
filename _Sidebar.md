@@ -69,3 +69,10 @@
       * [Internal QA testing](https://github.com/Scarzard/StormHowlers/wiki/7.-QA-Plan#internal-qa-testing)
       * [External QA testing](https://github.com/Scarzard/StormHowlers/wiki/7.-QA-Plan#external-qa-testing)
 
+* [8. Production Plan](https://github.com/Scarzard/StormHowlers/wiki/8.-Production-plan)
+   * [Working plan](https://github.com/Scarzard/StormHowlers/wiki/8.-Production-plan#working-plan)
+   * [Milestones](https://github.com/Scarzard/StormHowlers/wiki/8.-Production-plan#milestones)
+   * [Meetings record](https://github.com/Scarzard/StormHowlers/wiki/8.-Production-plan#meetings-record)
+   * [Sprints](https://github.com/Scarzard/StormHowlers/wiki/8.-Production-plan#sprints)
+   * [Risk contingency list](https://github.com/Scarzard/StormHowlers/wiki/8.-Production-plan#risk-contingency-list)
+   * [Gantt chart](https://github.com/Scarzard/StormHowlers/wiki/8.-Production-plan#gantt-chart)

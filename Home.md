@@ -6,14 +6,14 @@
 
 # Command&Conquer: WarZone 
 
-![game logo](https://cncnet.org/images/games/red-alert-2/logo.png)
+![game logo](https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Wiki%20Images/Original%20game/logo%20red%20alert.jpg)
 
 We need to change this logo so it has our game name
 
 
 WarZone is a new experience following Command Conquer Red Alert2. The game takes place during the main events of the game. And the players will re-experience the conflicts between different groups in the area.
 
-The game will be a [RTS](Real Time Strategy) , Tower Defense game, where 2 players will battle to control the enemy’s base. Each player will need to come with a strategy to manage their resources to defend their base and attack the enemy. With resources they can build or upgrade buildings, and create troupes to attack. Counting on your different and their abilities. 
+The game will be a RTS (Real Time Strategy) , Tower Defense game, where 2 players will battle to control the enemy’s base. Each player will need to come with a strategy to manage their resources to defend their base and attack the enemy. With resources they can build or upgrade buildings, and create troupes to attack. Counting on your different and their abilities. 
 
 
 <p align="center">
@@ -30,11 +30,11 @@ We are an Indie developer team, formed by members from Barcelona, Spain. We come
 
 The 7 of us decided to work together to create the ultimate C&C [Command and Conquer] retro multiplayer experience that the saga deserves.
 
-Our Goal is to create a fully functional game with the resources we haves and the skills we learnt in our last projects. We are not aiming to make just a game, we are hunting for a thrilling experience.
+Our Goal is to create a fully functional game with the resources we have and the skills we learnt in our last projects. We are not aiming to make just a game, we are hunting for a thrilling experience.
 
 ### Roles and personal Github links
 
-We have assigned different roles that each member wants to supervise in order to assure the greatness and successfulness of this military experience.
+We have assigned different roles that each member wants to supervise in order to assure greatness and successfulness of this military experience.
 Our inside developer structure:
 
 - ![](https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Wiki%20Images/Home%20Page/COMMANDO.png) **Lead:** Andrés Saladrigas
@@ -103,11 +103,12 @@ _**From top to bottom and from left to right:** Andrés Saladrigas, Victor Chen,
 
 
 <p align="center">
-  <img  src="https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Images/goldstar.png" width="50">
+  <img  src="https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Wiki%20Images/Home%20Page/goldstar.png" width="50">
 </p>
 
 ### Disclaimer
-###### The team is not the author or owner of any of the assests of the original game Command and Conquer: Red Alert2. This is ment to be a student project. We do not plan to comercialize or gain any tipe of economical benefit from it.
+
+###### The team is not the author or owner of any of the assets of the original game Command and Conquer: Red Alert2. This is meant to be a student project. We do not plan to commercialize or gain any type of economical benefit from it.
 ###### Any content from the original game is owned by Electronic Arts and created by the respective artists and developers.
 
 

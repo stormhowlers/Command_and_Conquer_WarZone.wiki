@@ -22,6 +22,21 @@ The game will be a RTS (Real Time Strategy) , Tower Defense game, where 2 player
   <img  src="https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Wiki%20Images/Home%20Page/goldstar.png" width="50">
 </p>
 
+## Index
+
+* [Command & Conquer: Red Alert 2](https://github.com/Scarzard/StormHowlers/wiki/1.-Original-Game:-Command-&-Conquer-Red-Alert-2)
+* [Game Design Document](https://github.com/Scarzard/StormHowlers/wiki/2.-GDD-(Game-Design-Document)) 
+* [User Interface Document](https://github.com/Scarzard/StormHowlers/wiki/3.-UI-Document)
+* [Audio Bible](https://github.com/Scarzard/StormHowlers/wiki/4.-Audio-Bible)
+* [Art Bible](https://github.com/Scarzard/StormHowlers/wiki/5.-Art-Bible)
+* [Technical Design Document](https://github.com/Scarzard/StormHowlers/wiki/6.-TDD-(Tech-Design-Document))
+* [QA Plan](https://github.com/Scarzard/StormHowlers/wiki/7.-QA-Plan)
+* [Production Plan](https://github.com/Scarzard/StormHowlers/wiki/8.-Production-plan)
+* [Contact](https://github.com/Scarzard/StormHowlers/wiki/Contact-us)
+* [Bibliography](https://github.com/Scarzard/StormHowlers/wiki/Bibliographic-information)
+
+
+
 ## The Team: StormHowlers
 
 ![StormHowlers Logo](https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Wiki%20Images/Home%20Page/stormhowlers%20with%20catchphrase.png)
@@ -70,19 +85,6 @@ _**From top to bottom and from left to right:** Andrés Saladrigas, Victor Chen,
   <img  src="https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Wiki%20Images/Home%20Page/goldstar.png" width="50">
 </p>
 
-
-## Index
-
-* [Command & Conquer: Red Alert 2](https://github.com/Scarzard/StormHowlers/wiki/1.-Original-Game:-Command-&-Conquer-Red-Alert-2)
-* [Game Design Document](https://github.com/Scarzard/StormHowlers/wiki/2.-GDD-(Game-Design-Document)) 
-* [User Interface Document](https://github.com/Scarzard/StormHowlers/wiki/3.-UI-Document)
-* [Audio Bible](https://github.com/Scarzard/StormHowlers/wiki/4.-Audio-Bible)
-* [Art Bible](https://github.com/Scarzard/StormHowlers/wiki/5.-Art-Bible)
-* [Technical Design Document](https://github.com/Scarzard/StormHowlers/wiki/6.-TDD-(Tech-Design-Document))
-* [QA Plan](https://github.com/Scarzard/StormHowlers/wiki/7.-QA-Plan)
-* [Production Plan](https://github.com/Scarzard/StormHowlers/wiki/8.-Production-plan)
-* [Contact](https://github.com/Scarzard/StormHowlers/wiki/Contact-us)
-* [Bibliography](https://github.com/Scarzard/StormHowlers/wiki/Bibliographic-information)
 
 
 <p align="center">

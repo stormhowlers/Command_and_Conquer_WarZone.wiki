@@ -51,5 +51,20 @@
    * [Version List](https://github.com/Scarzard/StormHowlers/wiki/6.-TDD-(Tech-Design-Document)#version-list)
    * [Build Delivery Method](https://github.com/Scarzard/StormHowlers/wiki/6.-TDD-(Tech-Design-Document)#build-delivery-method)
 
-
+* [7. QA Plan](https://github.com/Scarzard/StormHowlers/wiki/7.-QA-Plan)
+   * [Software used](https://github.com/Scarzard/StormHowlers/wiki/7.-QA-Plan#software-used)
+   * [Milestone delivery protocol](https://github.com/Scarzard/StormHowlers/wiki/7.-QA-Plan#milestone-delivery-protocol)
+      * [External milestones](https://github.com/Scarzard/StormHowlers/wiki/7.-QA-Plan#external-milestones)
+      * [Internal milestones](https://github.com/Scarzard/StormHowlers/wiki/7.-QA-Plan#internal-milestones)
+   * [QA workflows](https://github.com/Scarzard/StormHowlers/wiki/7.-QA-Plan#qa-workflows)
+      * [Simplified QA workflow](https://github.com/Scarzard/StormHowlers/wiki/7.-QA-Plan#simplified-qa-workflow)
+      * [Workflow when performing QA tests](https://github.com/Scarzard/StormHowlers/wiki/7.-QA-Plan#workflow-when-performing-qa-tests)
+      * [Workflow when performing Quality Tests](https://github.com/Scarzard/StormHowlers/wiki/7.-QA-Plan#workflow-when-performing-quality-tests)
+   * [Ticket parameters](https://github.com/Scarzard/StormHowlers/wiki/7.-QA-Plan#ticket-parameters)
+      * [Template for Github issues](https://github.com/Scarzard/StormHowlers/wiki/7.-QA-Plan#template-for-github-issues)
+         * [Labels](https://github.com/Scarzard/StormHowlers/wiki/7.-QA-Plan#labels)
+      * [Template for HacknPlan](https://github.com/Scarzard/StormHowlers/wiki/7.-QA-Plan#template-for-hacknplan)
+   * [Process for Quality Assurance](https://github.com/Scarzard/StormHowlers/wiki/7.-QA-Plan#process-for-quality-assurance)
+      * [Internal QA testing](https://github.com/Scarzard/StormHowlers/wiki/7.-QA-Plan#internal-qa-testing)
+      * [External QA testing](https://github.com/Scarzard/StormHowlers/wiki/7.-QA-Plan#external-qa-testing)
 

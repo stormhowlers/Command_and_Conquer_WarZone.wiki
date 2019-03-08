@@ -12,3 +12,10 @@
          * [RedAlert Series](https://github.com/Scarzard/StormHowlers/wiki/1.-Original-Game:-Command-&-Conquer-Red-Alert-2#red-alert-series) 
 
 * [2. GDD](https://github.com/Scarzard/StormHowlers/wiki/2.-GDD-(Game-Design-Document)) 
+    * [Overview](https://github.com/Scarzard/StormHowlers/wiki/2.-GDD-(Game-Design-Document)#overview)
+    * [Game Pillars](https://github.com/Scarzard/StormHowlers/wiki/2.-GDD-(Game-Design-Document)#game-pillars)
+    * [Game Flow](https://github.com/Scarzard/StormHowlers/wiki/2.-GDD-(Game-Design-Document)#game-flow)
+    * [Gameplay](https://github.com/Scarzard/StormHowlers/wiki/2.-GDD-(Game-Design-Document)#gameplay)
+    * [Gameplay systems](https://github.com/Scarzard/StormHowlers/wiki/2.-GDD-(Game-Design-Document)#gameplay-systems)
+    * [Elements and features](https://github.com/Scarzard/StormHowlers/wiki/2.-GDD-(Game-Design-Document)#elements-and-features)
+    * [Controls](https://github.com/Scarzard/StormHowlers/wiki/2.-GDD-(Game-Design-Document)#controls)

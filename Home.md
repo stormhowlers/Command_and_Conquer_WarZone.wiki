@@ -4,12 +4,6 @@
   <img  src="https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Wiki%20Images/Home%20Page/goldstar.png" width="100">
 </p>
 
-## Index 
-* [C&C Analysis](https://github.com/Scarzard/StormHowlers/wiki/1.-Original-Game:-Command-&-Conquer-Red-Alert-2#command--conquer-analysis)
-* [RTS Genre](https://github.com/Scarzard/StormHowlers/wiki/1.-Original-Game:-Command-&-Conquer-Red-Alert-2#the-rts-genre)
-* [C&C Games](https://github.com/Scarzard/StormHowlers/wiki/1.-Original-Game:-Command-&-Conquer-Red-Alert-2#command--conquer-games) 
-   * [RedAlert Series](https://github.com/Scarzard/StormHowlers/wiki/1.-Original-Game:-Command-&-Conquer-Red-Alert-2#red-alert-series) 
-
 # Command&Conquer: WarZone 
 
 ![game logo](https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Wiki%20Images/Original%20game/logo%20red%20alert.jpg)

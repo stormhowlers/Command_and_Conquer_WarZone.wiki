@@ -36,5 +36,5 @@
         * [Visual Hierarchy](https://github.com/Scarzard/StormHowlers/wiki/5.-Art-Bible#visual-hierarchy)
     * [Environment/Atmosphere](https://github.com/Scarzard/StormHowlers/wiki/5.-Art-Bible#environment--atmosphere)
     * [UI](https://github.com/Scarzard/StormHowlers/wiki/5.-Art-Bible#ui)
-    *[Technical Guidelines](https://github.com/Scarzard/StormHowlers/wiki/5.-Art-Bible#technical-guidelines)
+    * [Technical Guidelines](https://github.com/Scarzard/StormHowlers/wiki/5.-Art-Bible#technical-guidelines)
         * [Programs](https://github.com/Scarzard/StormHowlers/wiki/5.-Art-Bible#programs)

@@ -5,6 +5,7 @@
          * [Team photo](https://github.com/Scarzard/StormHowlers/wiki#team-photo)
    * [License](https://github.com/Scarzard/StormHowlers/wiki#license)
    * [Disclaimer](https://github.com/Scarzard/StormHowlers/wiki#disclaimer)
+
 * [1. Original Game](https://github.com/Scarzard/StormHowlers/wiki/1.-Original-Game:-Command-&-Conquer-Red-Alert-2#command--conquer-analysis) 
    * [C&C Analysis](https://github.com/Scarzard/StormHowlers/wiki/1.-Original-Game:-Command-&-Conquer-Red-Alert-2#command--conquer-analysis)
       * [RTS Genre](https://github.com/Scarzard/StormHowlers/wiki/1.-Original-Game:-Command-&-Conquer-Red-Alert-2#the-rts-genre)

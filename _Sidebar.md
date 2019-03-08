@@ -11,3 +11,4 @@
       * [C&C Games](https://github.com/Scarzard/StormHowlers/wiki/1.-Original-Game:-Command-&-Conquer-Red-Alert-2#command--conquer-games) 
          * [RedAlert Series](https://github.com/Scarzard/StormHowlers/wiki/1.-Original-Game:-Command-&-Conquer-Red-Alert-2#red-alert-series) 
 
+* [2. GDD](https://github.com/Scarzard/StormHowlers/wiki/2.-GDD-(Game-Design-Document)) 

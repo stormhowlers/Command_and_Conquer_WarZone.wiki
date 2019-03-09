@@ -6,7 +6,7 @@ Anything else, if you want to contact any of the members feel free to contact us
 
 **Twitter**
 
-<img src="https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Images/twiiter%20gif.gif" width="100">
+<img src="https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Wiki%20Images/Contact%20Us/twiiter%20gif.gif" width="100">
 
 [@StormHowlers](https://twitter.com/StormHowlers)
 
@@ -14,7 +14,7 @@ Anything else, if you want to contact any of the members feel free to contact us
 
 
 
-<img src="https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Images/gmail%20logo.gif" width="100">
+<img src="https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Wiki%20Images/Contact%20Us/gmail%20logo.gif" width="100">
 
 StormHowlersDevelopers@gmail.com
 

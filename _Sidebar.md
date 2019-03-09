@@ -82,3 +82,7 @@
    * [Sprints](https://github.com/Scarzard/StormHowlers/wiki/8.-Production-plan#sprints)
    * [Risk contingency list](https://github.com/Scarzard/StormHowlers/wiki/8.-Production-plan#risk-contingency-list)
    * [Gantt chart](https://github.com/Scarzard/StormHowlers/wiki/8.-Production-plan#gantt-chart)
+
+* [Contact](https://github.com/Scarzard/StormHowlers/wiki/Contact-us)
+
+* [Bibliographic information](https://github.com/Scarzard/StormHowlers/wiki/Bibliographic-information)

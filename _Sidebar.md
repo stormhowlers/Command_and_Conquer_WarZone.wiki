@@ -29,6 +29,10 @@
 
 
 * [4. Audio Bible](https://github.com/Scarzard/StormHowlers/wiki/4.-Audio-Bible)
+    * [Music](https://github.com/Scarzard/StormHowlers/wiki/4.-Audio-Bible#music)
+    * [Music Library](https://github.com/Scarzard/StormHowlers/wiki/4.-Audio-Bible#music-library)
+    * [Our Game](https://github.com/Scarzard/StormHowlers/wiki/4.-Audio-Bible#our-game)
+    * [Technical Information](https://github.com/Scarzard/StormHowlers/wiki/4.-Audio-Bible#technical-information)
 
 * [5. Art Bible](https://github.com/Scarzard/StormHowlers/wiki/5.-Art-Bible)
     * [Art Style](https://github.com/Scarzard/StormHowlers/wiki/5.-Art-Bible#art-style)

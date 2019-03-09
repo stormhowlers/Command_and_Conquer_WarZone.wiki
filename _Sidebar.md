@@ -25,6 +25,8 @@
     * [Main Menu](https://github.com/Scarzard/StormHowlers/wiki/3.-UI-Document#main-menu)
     * [In Game](https://github.com/Scarzard/StormHowlers/wiki/3.-UI-Document#in-game)
     * [Pause Menu](https://github.com/Scarzard/StormHowlers/wiki/3.-UI-Document#pause-menu)
+    * [Victory Screen ](https://github.com/Scarzard/StormHowlers/wiki/3.-UI-Document#victory-screen)
+
 
 * [4. Audio Bible](https://github.com/Scarzard/StormHowlers/wiki/4.-Audio-Bible)
 

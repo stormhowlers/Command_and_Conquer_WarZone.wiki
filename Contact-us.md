@@ -18,7 +18,5 @@ Anything else, if you want to contact any of the members feel free to contact us
 
 StormHowlersDevelopers@gmail.com
 
-
-
-
+[< Back ](https://github.com/Scarzard/StormHowlers/wiki/Bibliographic-information) | 
 [Home](https://github.com/Scarzard/StormHowlers/wiki)

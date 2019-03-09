@@ -86,11 +86,6 @@ _**From top to bottom and from left to right:** Andrés Saladrigas, Victor Chen,
 </p>
 
 
-
-<p align="center">
-  <img  src="https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Wiki%20Images/Home%20Page/goldstar.png" width="50">
-</p>
-
 ## License
 
 > MIT License

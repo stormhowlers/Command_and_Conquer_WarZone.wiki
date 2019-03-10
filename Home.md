@@ -6,7 +6,7 @@
 
 # Command&Conquer: WarZone 
 
-![game logo](https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Wiki%20Images/Original%20game/logo%20red%20alert.jpg)
+![game logo](https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Wiki%20Images/Home%20Page/WarZone_logo.png)
 
 We need to change this logo so it has our game name
 

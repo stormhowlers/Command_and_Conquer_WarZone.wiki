@@ -8,12 +8,10 @@
 
 ![game logo](https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Wiki%20Images/Home%20Page/WarZone_logo.png)
 
-We need to change this logo so it has our game name
 
+WarZone is a new experience following Command Conquer Red Alert 2. The game takes place during the main events of the game. And the players will re-experience the conflicts between the different factions.
 
-WarZone is a new experience following Command Conquer Red Alert2. The game takes place during the main events of the game. And the players will re-experience the conflicts between different groups in the area.
-
-The game will be a RTS (Real Time Strategy) , Tower Defense game, where 2 players will battle to control the enemy’s base. Each player will need to come with a strategy to manage their resources to defend their base and attack the enemy. With resources they can build or upgrade buildings, and create troupes to attack. Counting on your different and their abilities. 
+The game will be a RTS (Real Time Strategy) , Tower Defense game, where 2 players will battle to control the enemy’s base. Each player will need to come with a strategy to manage their resources to defend their base and attack the enemy. With resources they can build or upgrade buildings, and create troops to attack. You will also have game-changing abilities at your disposal.
 
 
 <p align="center">
@@ -41,11 +39,11 @@ The game will be a RTS (Real Time Strategy) , Tower Defense game, where 2 player
 
 ![StormHowlers Logo](https://raw.githubusercontent.com/Scarzard/StormHowlers/Wiki/Wiki%20Images/Home%20Page/stormhowlers%20with%20catchphrase.png)
 
-We are an Indie developer team, formed by members from Barcelona, Spain. We come from the UPC Game Design and Development degree, with different successful personal projects on our back.
+We are an Indie development team, formed by members from Barcelona, Spain. We come from the UPC Game Design and Development degree, with different successful personal projects on our back.
 
 The 7 of us decided to work together to create the ultimate C&C [Command and Conquer] retro multiplayer experience that the saga deserves.
 
-Our Goal is to create a fully functional game with the resources we have and the skills we learnt in our last projects. We are not aiming to make just a game, we are hunting for a thrilling experience.
+Our Goal is to create a fully functional game with the resources we have and the skills we have learnt in our last projects. We are not aiming to make just a game, we are hunting for a thrilling experience.
 
 ### Roles and personal Github links
 

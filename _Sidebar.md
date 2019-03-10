@@ -35,6 +35,7 @@
     * [Technical Information](https://github.com/Scarzard/StormHowlers/wiki/4.-Audio-Bible#technical-information)
 
 * [5. Art Bible](https://github.com/Scarzard/StormHowlers/wiki/5.-Art-Bible)
+    * [Sprite Library](https://github.com/Scarzard/StormHowlers/wiki/5.-Art-Bible#sprite-library) 
     * [Art Style](https://github.com/Scarzard/StormHowlers/wiki/5.-Art-Bible#art-style)
     * [Character/Building Art](https://github.com/Scarzard/StormHowlers/wiki/5.-Art-Bible#character--building-art)
     * [Camera](https://github.com/Scarzard/StormHowlers/wiki/5.-Art-Bible#camera)

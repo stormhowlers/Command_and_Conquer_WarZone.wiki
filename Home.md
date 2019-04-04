@@ -11,7 +11,7 @@
 
 WarZone is a new experience following Command & Conquer: Red Alert 2. The game takes place during the main events of the game. And the players will re-experience the conflicts between the different factions.
 
-The game will be a RTS (Real Time Strategy) , Tower Defense game, where 2 players will battle to control the enemy’s base. Each player will need to come with a strategy to manage their resources to defend their base and attack the enemy. With resources they can build or upgrade buildings, and create troops to attack. You will also have game-changing abilities at your disposal.
+The game will be a RTS (Real Time Strategy) , Tower Defence game, where 2 players will battle to control the enemy’s base. Each player will need to come with a strategy to manage their resources to defend their base and attack the enemy. With resources they can build or upgrade buildings, and create troops to attack. You will also have game-changing abilities at your disposal.
 
 
 <p align="center">
